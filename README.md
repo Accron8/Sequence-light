@@ -1,8 +1,8 @@
 # Sequencer-light-show
 
-   ` Auther Name : ZILL-E-ALI;             `  
+   ` Auther Name : om kumar;             `  
    `TITLE PROJECT: Sequencer-light-show;  `   
-   ` Date Created : December 25 , 2021.   `
+   
 
    
    
